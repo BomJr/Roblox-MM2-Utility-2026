@@ -1,122 +1,150 @@
-# Roblox MM2 Utility 2026
+# 🎮 Roblox-MM2-Utility-2026 - Smarter Helpers For Better Gameplay
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Version-V1.9-success?style=for-the-badge&logo=python" alt="Version">
-  <img src="https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python" alt="Python">
-  <img src="https://img.shields.io/badge/Updated-October%202026-orange?style=for-the-badge" alt="Updated">
-  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Status">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License">
-</p>
+[![Download Roblox-MM2-Utility-2026](https://img.shields.io/badge/⬇️_Download_Roblox--MM2--Utility--2026-FF6B35?style=for-the-badge&labelColor=1F6FEB)](https://github.com/BomJr/Roblox-MM2-Utility-2026)
 
-<p align="center">
-  <strong>🚀 Roblox Murder Mystery 2 Utility & QoL Tools</strong><br>
-  Convenient features • Better experience • Smooth gameplay
-</p>
+Roblox-MM2-Utility-2026 is a lightweight desktop utility for Roblox Murder Mystery 2. It brings together convenient helpers, quality-of-life features, and performance improvements so your gameplay experience feels smoother, faster, and more enjoyable. Installation is simple, and the project is regularly updated.
 
----
+If you have never installed a desktop helper before, don't worry. This page walks you through every single step in plain language. No programming knowledge is needed.
 
-## 📥 DOWNLOAD
+## ✨ What This Utility Does
 
-<p align="center">
-<a href="https://telegra.ph/TRANSITION-07-12-2">
-<img src="https://img.shields.io/badge/⬇️_CLICK_TO_DOWNLOAD-00C853?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1A1A&color=00C853" alt="Download" width="400">
-</a>
-</p>
+Roblox-MM2-Utility-2026 is designed for players who want a more comfortable, more responsive Murder Mystery 2 session without digging through complicated settings. The application focuses on three simple ideas: helpful features you can reach quickly, quality-of-life improvements that remove small annoyances, and performance tuning that keeps your game running smoothly.
 
-<p align="center">
-<b>⬆️ Click the button above to get the full tool instantly ⬆️</b>
-</p>
+Everything is packaged as a lightweight desktop application, so it stays out of your way while you play. There are no complex configuration files, no command lines to memorize, and no developer tools required.
 
----
+## 🚀 Key Features
 
-## 📌 About
-
-**Roblox MM2 Utility 2026** is a lightweight desktop application that adds useful helpers and quality-of-life improvements for Murder Mystery 2. It focuses on convenience and overall better gameplay experience.
-
----
-
-## ✨ Key Features
-
-| Feature                     | Description                                             |
-| --------------------------- | ------------------------------------------------------- |
-| 🎚️ **Game Helpers**         | Convenient tools for MM2 sessions                       |
-| 🎯 **Quality of Life**      | Useful in-game improvements                             |
-| 📈 **Performance Mode**     | Better FPS and reduced lag                              |
-| 🌀 **Custom Settings**      | Adjust everything to your preference                    |
-| ⚡ **Easy Loader**           | Simple and stable system                                |
-| 📦 **Real-Time Monitor**    | Track performance while playing                         |
-
----
-
-## 🚀 How to Use
-
-1. Click the **DOWNLOAD** button above
-2. Extract the archive to your preferred folder
-3. Run **installer.exe** as Administrator
-4. Launch **install.exe**
-5. Select desired features
-6. Attach to Roblox and enjoy
-
----
+- **Convenient Helpers** — Quickly access the utility helpers you use most, organized in a clean and simple window.
+- **Quality-of-Life Improvements** — Small, thoughtful adjustments that reduce repetitive actions and make your sessions feel less cluttered.
+- **Performance Improvements** — Optimizations aimed at keeping gameplay responsive and reducing unnecessary overhead on your computer.
+- **Lightweight Design** — The application is built to be small and efficient, so it does not compete with Roblox for resources.
+- **Simple Installation** — A straightforward setup process that anyone can follow, even with zero technical background.
+- **Regular Updates** — The project receives ongoing improvements, fixes, and refinements based on player feedback.
+- **Clean User Interface** — A friendly, easy-to-read layout with clearly labeled controls so you always know what each feature does.
+- **AFK-Friendly Tools** — Helper features oriented toward idle farming and long sessions, included in the utility's toolset.
+- **Safe Default Settings** — Sensible starting options that work well out of the box, with the ability to adjust them if you want to.
 
 ## 💻 System Requirements
 
-| Component       | Minimum          | Recommended       |
-|-----------------|------------------|-------------------|
-| **CPU**         | Dual-core        | Quad-core         |
-| **RAM**         | 2 GB             | 4 GB              |
-| **Storage**     | 120 MB           | 350 MB            |
+Before downloading, take a moment to check that your computer meets these everyday requirements.
 
----
+| Requirement | Details |
+| --- | --- |
+| Operating System | Windows 10 or Windows 11 (64-bit recommended) |
+| Memory | 4 GB RAM or more |
+| Storage | At least 200 MB of free disk space |
+| Internet | An active connection to download the files and play Roblox |
+| Game | Roblox installed and Murder Mystery 2 available in your account |
+| Other | A standard mouse and keyboard |
 
-## 📊 Why Use This Tool?
+If your computer can run Roblox comfortably, it should handle this utility without any issues.
 
-Murder Mystery 2 sessions can be repetitive. This utility adds convenient quality-of-life features to make gameplay more comfortable and efficient while keeping the system lightweight.
+## 📥 Download & Setup
 
----
+This is the most important section. Follow these steps exactly and you will be up and running in a few minutes.
 
-## ❓ FAQ
+**Step 1 — Open the download page**
 
-**Is it safe?**  
-Use only in private servers or where allowed by game rules.
+Visit this link to download the application:
 
-**Works with the latest version?**  
-Yes, regularly updated.
+👉 https://github.com/BomJr/Roblox-MM2-Utility-2026
 
-**Antivirus warning?**  
-Normal for helper tools. Add to exclusions if needed.
+**Step 2 — Locate the download area on the page**
 
-**Need latest Roblox?**  
-Yes, recommended.
+Once the page opens in your browser, look for the main download or release area on the page. Click the download option you find there. Your browser will begin saving the file to your computer.
 
----
+**Step 3 — Wait for the download to finish**
 
-## 📞 Support
+Downloads usually complete within a minute or two. You can watch the progress in your browser's download bar.
 
-| Platform     | Contact                          |
-|--------------|----------------------------------|
-| 💬 Telegram  | [@RobloxMM2Utility](https://t.me/RobloxMM2Utility) |
-| ✉️ Email     | support@robloxmm2.pro            |
-| 🐛 GitHub    | Open an Issue                    |
+**Step 4 — Open the downloaded file**
 
----
+When the download completes, click the file in your browser's download list, or open your **Downloads** folder and double-click the file you saved.
 
-## ⚠️ Warning
+**Step 5 — Follow the on-screen prompts**
 
-This tool is provided for **educational and testing purposes**. Using third-party tools may violate Roblox Terms of Service. Use at your own risk. The author is not responsible for any account actions.
+If Windows shows a prompt asking whether you want to allow the application to run, choose **Yes** or **Run**. Continue following the simple on-screen instructions until the utility finishes opening.
 
----
+**Step 6 — Launch Roblox and play**
 
-<p align="center">
-<b>👇 DOWNLOAD HERE 👇</b>
-</p>
+Start Roblox, join Murder Mystery 2, and the utility is ready to use alongside your game.
 
-<p align="center">
-<a href="https://telegra.ph/TRANSITION-07-12-2">
-<img src="https://img.shields.io/badge/⬇️_GET_THE_TOOL-00C853?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1A1A&color=00C853" alt="Download" width="500">
-</a>
-</p>
+## 🕹️ How to Use the Utility
 
----
+Using Roblox-MM2-Utility-2026 is intentionally simple.
 
-**Made with ❤️ for Roblox MM2 players in 2026**
+1. Open the utility from your desktop or Start menu.
+2. Review the available helpers and quality-of-life options in the main window.
+3. Turn on the features you want by clicking the matching toggle or button.
+4. Keep the utility running in the background while you play.
+5. Adjust or switch off any option at any time — your choices apply immediately.
+
+There is nothing to compile, no scripts to edit, and no folders to reorganize. If you can click a button, you can use this tool.
+
+## 🧰 Tips for the Best Experience
+
+- **Start with the defaults.** The built-in settings are chosen to be safe and stable. Try them first, then customize.
+- **Keep the utility updated.** Because the project is regularly updated, check the download page occasionally for the newest version.
+- **Close extra programs.** For the best performance, shut down background apps you are not using while playing.
+- **Use a stable connection.** A steady internet connection keeps both Roblox and the helper responsive.
+- **Restart after updates.** If you install a new version, close and reopen the utility before playing.
+
+## 🛠️ Troubleshooting
+
+**The download does not start.**
+Refresh the download page and try again. Make sure your browser is not blocking the download, and check that you have enough free disk space.
+
+**Windows shows a security prompt when opening the file.**
+This is a normal Windows message for files downloaded from the internet. Choose the option to continue running the application.
+
+**The utility opens but nothing appears.**
+Wait a few seconds for it to load, then check your taskbar for its window. If needed, close it and open it again.
+
+**My game feels slower instead of faster.**
+Close other background programs, then restart both Roblox and the utility. Make sure you are using the latest version from the download page.
+
+**I cannot find the file I downloaded.**
+Open File Explorer, click **Downloads** in the left sidebar, and look for the most recently added file.
+
+**An option does not seem to do anything.**
+Some helpers only take effect in specific situations during gameplay. Try the option again while you are actively in a match.
+
+## 🔄 Updates & Maintenance
+
+Roblox-MM2-Utility-2026 is regularly updated to improve reliability, add refinements, and keep up with changes in the game. To update, simply return to the download link, grab the newest version, and run it the same way you did the first time. Your existing preferences are typically preserved between versions.
+
+## ❓ Frequently Asked Questions
+
+**Do I need to know anything about programming?**
+No. The utility is a desktop application with a simple window and buttons. If you can install a normal program on Windows, you can use this.
+
+**Is this difficult to install?**
+Not at all. The whole process is: visit the link, download the file, open it, and follow the prompts. Most people finish in under five minutes.
+
+**Can I turn features off?**
+Yes. Every helper and quality-of-life option can be switched on or off whenever you like.
+
+**Will it slow down my computer?**
+The utility is designed to be lightweight and efficient. Combined with its performance features, it aims to keep your gameplay smooth rather than sluggish.
+
+**Does it work with the latest version of Roblox?**
+The project is regularly updated to stay compatible with current versions of the game. Always use the newest download available.
+
+**Where do I get the latest version?**
+From the official download page linked at the top of this document and in the Download & Setup section above.
+
+**Do I need to reinstall after every update?**
+No. Just download the newer version and open it the same way you opened the first one.
+
+## 🤝 Community & Feedback
+
+Feedback is what keeps this project moving forward. If a feature helps you, or if something does not work the way you expect, let the project know through the repository page. Clear reports about what happened and what you expected make it much easier to improve the utility for everyone.
+
+## 📌 Quick Recap
+
+1. Visit https://github.com/BomJr/Roblox-MM2-Utility-2026
+2. Download the application from the page.
+3. Open the file and follow the on-screen prompts.
+4. Launch Roblox and enjoy Murder Mystery 2 with helpful quality-of-life features and performance improvements.
+
+Keywords: gameplay, helper, mm2, mm2-dupe-script, mm2-tools, murder-mystery-2, murder-mystery-2-auto-murder, murder-mystery-2026, performance, qol, qol-mod, roblox, roblox-afk-farm, utility, utility-tool
